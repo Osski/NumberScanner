@@ -1,0 +1,10 @@
+NumberScanner/
+NumberScanner-iOS/
+NumberScanner.xcodeproj/
+AppStoreScreenshots/
+*.swift
+*.xcodeproj
+*.xcworkspace
+*.xcarchive
+PRIVACY_POLICY.html
+TERMS_OF_USE.html

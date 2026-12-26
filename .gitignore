@@ -8,3 +8,4 @@ AppStoreScreenshots/
 *.xcarchive
 PRIVACY_POLICY.html
 TERMS_OF_USE.html
+build/

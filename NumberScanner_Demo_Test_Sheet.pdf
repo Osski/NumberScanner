@@ -1,0 +1,134 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<<
+  /Type /Page
+  /Parent 2 0 R
+  /MediaBox [0 0 612 792]
+  /Contents 4 0 R
+  /Resources <<
+    /Font <<
+      /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+      /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+      /F3 << /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+    >>
+  >>
+>>
+endobj
+4 0 obj
+<< /Length 1188 >>
+stream
+BT
+/F1 22 Tf
+50 720 Td
+(NumberScanner - App Review Demo Test Sheet) Tj
+ET
+
+BT
+/F2 11 Tf
+50 685 Td
+(Follow these instructions to test the OCR number scanning feature:) Tj
+ET
+
+BT
+/F2 10 Tf
+60 660 Td
+(1. Open the NumberScanner app and grant Camera permission.) Tj
+0 -16 Td
+(2. Aim the camera viewfinder at any of the numbers printed below.) Tj
+0 -16 Td
+(3. The app will immediately recognize the digits using OCR and generate an EAN-13 barcode.) Tj
+ET
+
+0.1 0.45 0.85 rg
+50 540 500 70 re
+f
+1 1 1 rg
+52 542 496 66 re
+f
+
+BT
+/F2 9 Tf
+0.4 0.4 0.4 rg
+70 590 Td
+(SAMPLE 1 - STANDARD 13-DIGIT EAN CODE:) Tj
+ET
+
+BT
+/F3 26 Tf
+0 0 0 rg
+70 558 Td
+(8690123456785) Tj
+ET
+
+0.1 0.45 0.85 rg
+50 445 500 70 re
+f
+1 1 1 rg
+52 447 496 66 re
+f
+
+BT
+/F2 9 Tf
+0.4 0.4 0.4 rg
+70 495 Td
+(SAMPLE 2 - ALTERNATIVE 13-DIGIT NUMBER:) Tj
+ET
+
+BT
+/F3 26 Tf
+0 0 0 rg
+70 463 Td
+(9780201379624) Tj
+ET
+
+0.1 0.45 0.85 rg
+50 350 500 70 re
+f
+1 1 1 rg
+52 352 496 66 re
+f
+
+BT
+/F2 9 Tf
+0.4 0.4 0.4 rg
+70 400 Td
+(SAMPLE 3 - 12-DIGIT UPC SEQUENCE:) Tj
+ET
+
+BT
+/F3 26 Tf
+0 0 0 rg
+70 368 Td
+(012345678905) Tj
+ET
+
+BT
+/F2 10 Tf
+0.45 0.45 0.45 rg
+50 300 Td
+(Note: You can scan these numbers directly from this screen or from a printout.) Tj
+ET
+
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000454 00000 n 
+trailer
+<<
+  /Size 5
+  /Root 1 0 R
+>>
+startxref
+1694
+%%EOF
